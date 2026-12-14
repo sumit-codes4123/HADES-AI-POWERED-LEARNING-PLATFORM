@@ -1,0 +1,19 @@
+{
+  "name": "hades-learning-platform",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env services/main.ts",
+    "test": "node --test tests/*.test.ts",
+    "build": "npm --prefix frontend run build"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.3.15",
+    "@lezer/python": "^1.1.22",
+    "google-auth-library": "^11.4.0",
+    "pg": "^8.16.3"
+  }
+}
